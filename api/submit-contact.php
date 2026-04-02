@@ -91,7 +91,7 @@ function get_client_ip() {
  * 发送企业微信通知
  */
 function sendWechatNotification($data) {
-    $webhook = 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=7572e723-13e5-4385-8531-a3aa20e15d1b';
+    $webhook = '';
     
     // 构建 markdown 格式的消息内容
     $content = "### 📬 新的联系表单提交\n";
